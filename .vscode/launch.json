@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "On: список", "request": "launch", "type": "dart", "program": "lib/main.dart"},
+    {"name": "On: плитка", "request": "launch", "type": "dart", "program": "lib/main.dart", "toolArgs": ["--dart-define=GRID=true"]}
+  ]
+}
